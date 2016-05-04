@@ -1,5 +1,9 @@
 Welcome to the haskell-asteroids wiki!
 
-## Documentation
+## Meetings
 
-See [documentation](documentation) for detailed list of reports.
+See [meetings](meetings) for detailed list of protocols.
+
+## Concepts
+
+See [concepts](concepts) for detailed list of concept pages.
