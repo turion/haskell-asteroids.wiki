@@ -12,6 +12,6 @@ _Idea_
 _Level generation_
 * torus boundary conditions
 * possibly endless scrolling
-1. spaceship in the middle
-2. ...
+  * spaceship in the middle
+  * ...
 * limited scrolling
