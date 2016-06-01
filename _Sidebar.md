@@ -4,4 +4,4 @@
 
 [Meetings](meetings)
 
-[Meetings Template](meetings-template)
+[Meeting Template](meeting-template)
