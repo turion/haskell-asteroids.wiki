@@ -2,7 +2,7 @@
 
 ## Members
 
-Liv, Chris, Stanislav, Manuel
+Stanislav, Chris, Manuel
 
 ## Content
 * 
